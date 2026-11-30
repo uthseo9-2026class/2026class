@@ -497,7 +497,7 @@ a:focus-visible, button:focus-visible, .track:focus-visible, [tabindex="0"]:focu
     <div class="container">
       <div class="market-panel">
   
-      <figure class="poster">
+    <figure class="poster">
         <img src="img/market-poster.webp" width="1200" height="1696" alt="2026 송도청년마켓 포스터" loading="lazy" onerror="this.style.display='none'">
         <figcaption>2026 송도청년마켓 안내 포스터</figcaption>
       </figure>
@@ -505,15 +505,15 @@ a:focus-visible, button:focus-visible, .track:focus-visible, [tabindex="0"]:focu
         <span class="sec-kicker">SECTION 01 · YOUTH FLEA MARKET</span>
         <h2 id="h-market">송도청년마켓</h2>
         <!-- 대표 사진 1장 → 클릭하면 현장 사진 5장 팝업 (사진 목록 아래 ARCHIVE_DATA.market) -->
-        <button type="button" class="market-cover" data-program="market" aria-label="송도청년마켓 현장 사진">
+        <button type="button" class="market-cover" data-program="market" aria-label="송도청년마켓 현장 사진 보기">
           <img src="img/market-photo-1.webp" width="1600" height="1200" alt="" loading="lazy" onerror="this.style.display='none'">
-            <span class="cover-go">현장 보기 →</span>
+          <span class="cover-go" aria-hidden="true" style="position:absolute; right:16px; bottom:16px; z-index:2; display:inline-flex; align-items:center; padding:9px 14px; border-radius:999px; background:#FCFDFE; color:#0F172A; font-size:0.88rem; font-weight:800; box-shadow:0 4px 12px rgba(15,23,42,0.16);">현장 보기 →</span>
         </button>
       </div>
     </div>
     </div>
   </section>
-
+   
   <!-- 섹션 2: 2026 청년 맞춤 클래스 (통합 콘텐츠) -->
   <section class="sec class-archive" id="class" aria-labelledby="h-class">
     <div class="container">
